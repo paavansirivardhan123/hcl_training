@@ -37,7 +37,7 @@ class Order {
     }
 }
 
-public class Day3{
+class Day3{
 
     public static void main(String[] args) {
 

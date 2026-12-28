@@ -3,7 +3,7 @@
 import java.util.*;
 import java.util.function.*;
 
-public class Day1{
+class Day1{
     public static void main(String[] args) {
 
         List<Integer> attendance = Arrays.asList(95, 45, 80, 30, 100);
