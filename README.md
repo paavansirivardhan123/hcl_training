@@ -58,3 +58,9 @@ This repository contains Java, Git, and SQL examples and lesson notes. The files
 | [`sql-select-filtering-sorting.sql`](./online_classes/sql/sql-select-filtering-sorting.sql) | `SELECT`, `WHERE`, `AND`, `OR`, `NOT`, `ORDER BY` |
 | [`sql-operators-in-between-like.sql`](./online_classes/sql/sql-operators-in-between-like.sql) | `IN`, `NOT IN`, `BETWEEN`, and `LIKE` |
 | [`sql-food-delivery-case-study.sql`](./online_classes/sql/sql-food-delivery-case-study.sql) | Food delivery database practice problem |
+
+### Spring Boot E-Commerce Backend — [`ecommerce-backend/`](./online_classes/ecommerce-backend/)
+
+| Path | Topics |
+|---|---|
+| [`ecommerce-backend/`](./online_classes/ecommerce-backend/) | FakeStore API integration, Product CRUD, `@Valid` input validation, `GlobalExceptionHandler`, Spring Data JPA pagination, and [`postman_collection.json`](./online_classes/ecommerce-backend/postman_collection.json) |

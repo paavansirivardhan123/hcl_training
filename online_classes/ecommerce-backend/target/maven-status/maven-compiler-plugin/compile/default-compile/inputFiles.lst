@@ -1,0 +1,15 @@
+e:\hcl_training\online_classes\ecommerce-backend\src\main\java\com\hcl\training\ecommerce\controller\FakeStoreController.java
+e:\hcl_training\online_classes\ecommerce-backend\src\main\java\com\hcl\training\ecommerce\controller\ProductController.java
+e:\hcl_training\online_classes\ecommerce-backend\src\main\java\com\hcl\training\ecommerce\dto\ErrorResponse.java
+e:\hcl_training\online_classes\ecommerce-backend\src\main\java\com\hcl\training\ecommerce\dto\FakeStoreProductDto.java
+e:\hcl_training\online_classes\ecommerce-backend\src\main\java\com\hcl\training\ecommerce\dto\PagedResponse.java
+e:\hcl_training\online_classes\ecommerce-backend\src\main\java\com\hcl\training\ecommerce\dto\ProductRequest.java
+e:\hcl_training\online_classes\ecommerce-backend\src\main\java\com\hcl\training\ecommerce\dto\ProductResponse.java
+e:\hcl_training\online_classes\ecommerce-backend\src\main\java\com\hcl\training\ecommerce\EcommerceApplication.java
+e:\hcl_training\online_classes\ecommerce-backend\src\main\java\com\hcl\training\ecommerce\exception\ExternalServiceException.java
+e:\hcl_training\online_classes\ecommerce-backend\src\main\java\com\hcl\training\ecommerce\exception\GlobalExceptionHandler.java
+e:\hcl_training\online_classes\ecommerce-backend\src\main\java\com\hcl\training\ecommerce\exception\ResourceNotFoundException.java
+e:\hcl_training\online_classes\ecommerce-backend\src\main\java\com\hcl\training\ecommerce\model\Product.java
+e:\hcl_training\online_classes\ecommerce-backend\src\main\java\com\hcl\training\ecommerce\repository\ProductRepository.java
+e:\hcl_training\online_classes\ecommerce-backend\src\main\java\com\hcl\training\ecommerce\service\FakeStoreService.java
+e:\hcl_training\online_classes\ecommerce-backend\src\main\java\com\hcl\training\ecommerce\service\ProductService.java

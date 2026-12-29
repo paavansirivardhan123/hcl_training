@@ -1,0 +1,16 @@
+com\hcl\training\ecommerce\repository\ProductRepository.class
+com\hcl\training\ecommerce\dto\ErrorResponse.class
+com\hcl\training\ecommerce\dto\ProductResponse.class
+com\hcl\training\ecommerce\exception\ResourceNotFoundException.class
+com\hcl\training\ecommerce\service\ProductService.class
+com\hcl\training\ecommerce\dto\FakeStoreProductDto$Rating.class
+com\hcl\training\ecommerce\exception\ExternalServiceException.class
+com\hcl\training\ecommerce\dto\ProductRequest.class
+com\hcl\training\ecommerce\EcommerceApplication.class
+com\hcl\training\ecommerce\exception\GlobalExceptionHandler.class
+com\hcl\training\ecommerce\dto\PagedResponse.class
+com\hcl\training\ecommerce\service\FakeStoreService.class
+com\hcl\training\ecommerce\controller\FakeStoreController.class
+com\hcl\training\ecommerce\model\Product.class
+com\hcl\training\ecommerce\controller\ProductController.class
+com\hcl\training\ecommerce\dto\FakeStoreProductDto.class
